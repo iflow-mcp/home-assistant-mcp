@@ -2,13 +2,13 @@ from mcp.server.fastmcp import FastMCP
 from app.config import validate_config
 from app.tools import init_tools
 
-# Initialize FastMCP server
-mcp = FastMCP("home-assistant")
+def main():
+    # Initialize FastMCP server
+    mcp = FastMCP("home-assistant")
 
-# Initialize the tools with the FastMCP instance
-init_tools(mcp)
-
-if __name__ == "__main__":
+    # Initialize the tools with the FastMCP instance
+    init_tools(mcp)
+    
     # Validate configuration
     try:
         validate_config()
@@ -17,4 +17,7 @@ if __name__ == "__main__":
         exit(1)
         
     # Initialize and run the server using stdio transport
-    mcp.run(transport='stdio') 
+    mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main() 

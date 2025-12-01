@@ -1,0 +1,7 @@
+[2025-12-01 12:10:00] [开始] 开始处理项目: home-assistant-mcp
+[2025-12-01 12:10:01] [获取项目信息] GitHub URL: https://github.com/hpohlmann/home-assistant-mcp
+[2025-12-01 12:10:02] [✅ Fork成功] Fork到iflow-mcp组织成功
+[2025-12-01 12:10:03] [✅ 克隆成功] 项目已克隆到本地
+[2025-12-01 12:10:04] [✅ 修改配置] 已修改pyproject.toml，添加iflow-mcp_前缀和scripts
+[2025-12-01 12:10:05] [✅ 构建项目] uv build执行成功
+[2025-12-01 12:10:06] [✅ 本地测试成功] FastMCP测试成功，发现3个工具
